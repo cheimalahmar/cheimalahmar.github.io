@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos · Cheima Lahmar</title>
+  <meta name="description" content="Qui est Cheima Lahmar, étudiante en BUT MMI à Sorbonne Paris Nord : parcours, façon de travailler, passions et CV.">
+  <meta name="author" content="Cheima Lahmar">
+  <link rel="canonical" href="https://cheimalahmar.github.io/a-propos.html">
+
+  <!-- Petite icône dans l'onglet du navigateur -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Aperçu quand on partage le lien (LinkedIn, messages…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Cheima Lahmar · Portfolio">
+  <meta property="og:title" content="À propos · Cheima Lahmar">
+  <meta property="og:description" content="Qui est Cheima Lahmar, étudiante en BUT MMI à Sorbonne Paris Nord : parcours, façon de travailler, passions et CV.">
+  <meta property="og:url" content="https://cheimalahmar.github.io/a-propos.html">
+  <meta property="og:image" content="https://cheimalahmar.github.io/img/apercu.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400&family=JetBrains+Mono&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer="defer"></script>
+  <script>
+    /* Appliqué tout de suite pour éviter un flash blanc en mode sombre */
+    try { if (sessionStorage.getItem('theme') === 'sombre') document.documentElement.classList.add('sombre'); } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">C<span>.</span></a>
+      <nav class="menu">
+        <a href="index.html" data-en="Projects">Projets</a>
+        <a href="competences.html" data-en="Skills">Compétences</a>
+        <a href="a-propos.html" class="actif" data-en="About">À propos</a>
+        <a href="#contact" class="menu-contact" data-en="Contact">Contact</a>
+      </nav>
+      <div class="boutons">
+        <a class="btn-contact" href="#contact" data-en="Contact me">Me contacter</a>
+        <button id="btn-langue" class="btn-langue" aria-label="Changer de langue / Change language"><span class="fr">FR</span><span class="en">EN</span></button>
+        <button id="btn-theme" class="btn-rond" aria-label="Mode clair ou sombre">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <!-- Bouton du menu sur téléphone (3 traits) -->
+        <button id="btn-menu" class="btn-rond btn-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== PRÉSENTATION + CARTE DE VISITE ===== -->
+    <section class="clair section" data-etape="Moi" data-etape-en="Me">
+      <div class="conteneur moi">
+        <div>
+          <span class="etiquette" data-en="BUT MMI · Web development · Sorbonne Paris Nord">BUT MMI · Développement web · Sorbonne Paris Nord</span>
+          <h1 data-en="Hello,<br>I'm Cheima.">Bonjour,<br>moi c'est Cheima.</h1>
+          <div class="texte">
+            <p data-en="A second-year web development student, I work on what you see on a website as much as on what makes it run.">Étudiante en 2e année de développement web, je travaille aussi bien sur ce que l'on voit d'un site que sur ce qui le fait fonctionner.</p>
+            <p data-en="I take care of every step, on the technical side as well as the visual one, until the result truly meets the need.">Je soigne chaque étape, côté technique comme côté visuel, jusqu'à ce que le résultat réponde vraiment au besoin.</p>
+            <p data-en="Curious and open to everything, I love learning, organizing a team's work and seeing a project move forward together.">Curieuse et ouverte à tout, j'aime apprendre, organiser le travail d'une équipe et voir un projet avancer ensemble.</p>
+          </div>
+          <p class="stage" data-en="Looking for an internship from April 2027 · 3 to 4 months">À la recherche d'un stage dès avril 2027 · 3 à 4 mois</p>
+        </div>
+
+        <div class="carte-zone">
+          <div class="carte" role="img" aria-label="Carte de visite de Cheima Lahmar">
+            <div class="face avant">
+              <span class="monogramme">C.</span>
+              <div><span class="nom">Cheima Lahmar</span><small data-en="Web developer · front &amp; back">Développeuse web · front &amp; back</small></div>
+            </div>
+            <div class="face arriere">
+              <div><small data-en="Available">Disponible</small><p class="gros" style="margin:8px 0 0" data-en="Internship from<br>April 2027">Stage dès<br>avril 2027</p></div>
+              <p class="infos" style="margin:0"><span data-en="3 to 4 months · Paris area">3 à 4 mois · Île-de-France</span><br>cheimalahmar@icloud.com · 06 21 03 51 29</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CE QUE J'AIME DANS UN PROJET ===== -->
+    <section class="bordeaux section" data-etape="Ce que j'aime" data-etape-en="What I love">
+      <div class="conteneur">
+        <div class="titre-partie"><span class="etiquette" data-en="What I love in a project">Ce que j'aime dans un projet</span></div>
+        <div class="histoire">
+          <p class="phrase" data-en="For me, it all starts before the code.">Pour moi, tout commence avant le code.</p>
+          <div>
+            <p data-en="I love analyzing a project from every angle: the main target audience but also secondary ones, the competition, the right tone, and above all usability, so that every visitor understands the site right away.">J'aime analyser un projet sous tous ses angles : la cible principale, mais aussi les publics secondaires, la concurrence, le ton à adopter, et surtout l'ergonomie, pour que chaque visiteur comprenne le site du premier coup.</p>
+            <p data-en="I also love organizing: sharing tasks, planning, tracking progress with tools like Miro, and moving the team forward together. Even when I'm not leading the project, I suggest ideas to help us move forward.">J'aime aussi organiser : répartir les tâches, planifier, suivre l'avancement sur des outils comme Miro, et faire avancer l'équipe ensemble. Même quand je ne pilote pas le projet, je propose des pistes pour qu'on avance mieux.</p>
+            <p data-en="Then comes the time to build, front-end and back-end. And with every project, I love trying something new.">Vient ensuite le moment de construire, côté front comme côté back. Et à chaque projet, j'aime tester quelque chose de nouveau.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== UN PEU PLUS SUR MOI ===== -->
+    <section class="clair section" data-etape="Plus sur moi" data-etape-en="More about me">
+      <div class="conteneur">
+        <div class="titre-partie"><span class="etiquette" data-en="A bit more about me">Un peu plus sur moi</span></div>
+        <div class="cases">
+          <article class="case large">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10h36v22H6z M14 40l6-8M34 40l-6-8M13 18h14M13 24h9"/></svg>
+            <h3 data-en="I teach">Je transmets</h3>
+            <p data-en="I love giving private lessons: I support students from primary to high school with their homework and revision, and I've also taught French to adults from abroad.">J'aime donner des cours particuliers : j'accompagne des élèves du primaire au lycée dans leurs devoirs et leurs révisions, et j'ai aussi enseigné le français à des adultes étrangers.</p>
+          </article>
+          <article class="case large bordeaux">
+            <span class="etiquette" data-en="How I work">Ma façon de travailler</span>
+            <p class="grande-phrase" data-en="I take the time to understand before moving on.">Je prends le temps de comprendre avant d'avancer.</p>
+            <ol class="etapes">
+              <li><b>01</b><span data-en="Understand the concept">Comprendre la notion</span></li>
+              <li><b>02</b><span data-en="Put it into practice">La mettre en pratique</span></li>
+              <li><b>03</b><span data-en="Move on once it's mastered">Passer à la suite une fois acquise</span></li>
+            </ol>
+          </article>
+          <article class="case entier">
+            <span class="etiquette">Passions</span>
+            <div class="passions">
+              <div>
+                <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12a16 16 0 1 0 0.01 0z M24 4v8 M20 4h8 M24 28l7-7"/></svg>
+                <h3>Sport</h3>
+                <p data-en="I love running and doing sport: it simply makes me feel good.">J'aime courir et faire du sport : ça me fait tout simplement du bien.</p>
+              </div>
+              <div>
+                <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12c-6-4-12-4-18-2v26c6-2 12-2 18 2 6-4 12-4 18-2V10c-6-2-12-2-18 2z M24 12v26"/></svg>
+                <h3 data-en="Reading">Lecture</h3>
+                <p data-en="I read a lot of novels.">Je lis beaucoup de romans.</p>
+              </div>
+              <div>
+                <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 30h32v10H8z M8 30v-8h14v8 M26 30v-8h14v8 M12 22v-3h6v3 M30 22v-3h6v3"/></svg>
+                <h3 data-en="Creating">Créer</h3>
+                <p data-en="I love making things with my hands, like Lego: building an object piece by piece until it's finished.">J'aime créer et construire des choses de mes mains, comme des Lego : monter un objet pièce par pièce jusqu'au bout.</p>
+              </div>
+              <div>
+                <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 27l36-15-13 30-5-12z M24 30l18-18"/></svg>
+                <h3 data-en="Travel">Voyages</h3>
+                <p data-en="I love travelling and discovering new places, each one different from the last.">J'aime voyager et découvrir de nouveaux endroits, tous différents les uns des autres.</p>
+              </div>
+              <div>
+                <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6a14 14 0 0 1 8 25v5H16v-5a14 14 0 0 1 8-25z M18 40h12 M20 44h8"/></svg>
+                <h3 data-en="Curiosity">Curiosité</h3>
+                <p data-en="I love discovering jobs far from mine. Many of my friends study other fields, and I always learn things from them I had never heard before.">J'aime découvrir des métiers très loin du mien. Beaucoup de mes amis ont d'autres spécialités, et j'apprends toujours avec eux des choses que je n'avais jamais entendues.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PARCOURS + CV ===== -->
+    <section class="clair2 section" data-etape="Parcours" data-etape-en="Background">
+      <div class="conteneur parcours-cv">
+        <div>
+          <div class="titre-partie" style="margin-bottom:48px"><span class="etiquette" data-en="Background">Parcours</span></div>
+          <div class="parcours">
+            <div class="etape"><time>2025</time><b data-en="French Baccalaureate (general)">Baccalauréat général</b><span data-en="Majors in mathematics and computer science">Spécialités mathématiques et numérique et sciences informatiques</span></div>
+            <div class="etape"><time data-en="Today">Aujourd'hui</time><b>BUT MMI</b><span data-en="Web development track · IUT de Bobigny, Sorbonne Paris Nord University. A multidisciplinary program: web, design, communication, audiovisual.">Parcours développement web · IUT de Bobigny, Université Sorbonne Paris Nord. Une formation pluridisciplinaire : web, design, communication, audiovisuel.</span></div>
+            <div class="etape futur"><time data-en="April 2027">Avril 2027</time><b data-en="My internship">Mon stage</b><span data-en="3 to 4 months in web development, maybe in your team.">3 à 4 mois en développement web, peut-être dans votre équipe.</span></div>
+          </div>
+        </div>
+        <div class="carte-cv">
+          <span class="etiquette" data-en="Resume">CV</span>
+          <h2 data-en="Here is my resume">Voici mon CV</h2>
+          <a class="bouton" id="ouvrir-cv" href="cv/CV_Cheima_Lahmar.pdf" target="_blank" rel="noopener" data-en="View my resume →">Voir mon CV →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PANNEAU DU CV (caché au départ, ouvert par le bouton) ===== -->
+  <div class="panneau-cv" id="panneau-cv" hidden>
+    <div class="panneau-fond" id="fermer-fond"></div>
+    <aside class="panneau">
+      <div class="panneau-barre">
+        <span data-en="Resume · Cheima Lahmar">CV · Cheima Lahmar</span>
+        <div>
+          <a href="cv/CV_Cheima_Lahmar.pdf" target="_blank" rel="noopener">PDF&nbsp;→</a>
+          <button id="fermer-cv" aria-label="Fermer">✕</button>
+        </div>
+      </div>
+      <div class="panneau-contenu"><img src="img/cv.jpg" alt="CV de Cheima Lahmar"></div>
+    </aside>
+  </div>
+
+  <!-- ===== PIED DE PAGE : CONTACT ===== -->
+  <footer class="bordeaux pied" id="contact" data-etape="Contact">
+    <div class="conteneur">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div><span class="etiquette" data-en="Email">Mail</span><p><a href="mailto:cheimalahmar@icloud.com?subject=Contact%20depuis%20votre%20portfolio">cheimalahmar@icloud.com</a></p></div>
+        <div><span class="etiquette" data-en="Phone">Téléphone</span><p><a href="tel:+33621035129">06 21 03 51 29</a></p></div>
+        <div><span class="etiquette">LinkedIn</span><p><a href="https://www.linkedin.com/in/cheima-lahmar-089190339" target="_blank" rel="noopener">Cheima Lahmar</a></p></div>
+        <div><span class="etiquette">GitHub</span><p><a href="https://github.com/cheimalahmar" target="_blank" rel="noopener">cheimalahmar</a></p></div>
+        <div><span class="etiquette" data-en="Based in">Basée à</span><p data-en="Montreuil · Paris area">Montreuil · Île-de-France</p></div>
+        <div><span class="etiquette" data-en="Available">Disponible</span><p data-en="Internship from April 2027">Stage dès avril 2027</p></div>
+      </div>
+
+      <!-- Formulaire de contact : le message est envoyé à Formspree, qui me le transfère par mail -->
+      <form class="formulaire" id="formulaire" action="https://formspree.io/f/myejgeov" method="POST">
+        <p class="etiquette" data-en="Or write to me here">Ou écrivez-moi ici</p>
+        <div class="champs">
+          <label>
+            <span data-en="Your name">Votre nom</span>
+            <input type="text" name="nom" autocomplete="name" placeholder="Prénom Nom" required>
+          </label>
+          <label>
+            <span data-en="Your email">Votre mail</span>
+            <input type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr" required>
+          </label>
+        </div>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Bonjour Cheima, …" required></textarea>
+        </label>
+        <!-- Objet du mail que je reçois -->
+        <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+        <!-- Piège anti-robots : champ invisible, les humains le laissent vide -->
+        <input type="text" name="_gotcha" class="piege" tabindex="-1" autocomplete="off">
+        <button type="submit" class="bouton" data-en="Send →">Envoyer →</button>
+        <!-- Message affiché après l'envoi (rempli par script.js) -->
+        <p class="retour-formulaire" aria-live="polite"></p>
+        <!-- Données personnelles (RGPD) -->
+        <p class="rgpd" data-en="Your name and email are only used to reply to you. They are never shared. &lt;a href='mentions-legales.html#donnees'&gt;Learn more&lt;/a&gt;">Votre nom et votre mail servent uniquement à vous répondre. Ils ne sont jamais partagés. <a href="mentions-legales.html#donnees">En savoir plus</a></p>
+      </form>
+      <div class="cercle" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="rond" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+          <text fill="currentColor" font-size="11.5" font-family="Jost, Arial, sans-serif"><textPath href="#rond" textLength="500" lengthAdjust="spacing">BUT MMI ✦ SORBONNE PARIS NORD ✦ DÉVELOPPEMENT WEB ✦</textPath></text>
+        </svg>
+        <b>C</b>
+      </div>
+    </div>
+    <div class="bas-de-page">
+      <div class="conteneur"><span>Cheima Lahmar</span><a href="mentions-legales.html" data-en="Legal notice">Mentions légales</a><span>Portfolio · 2026</span></div>
+    </div>
+  </footer>
+
+  <!-- Bouton pour remonter en haut de la page -->
+  <a href="#" class="haut" id="haut" aria-label="Retour en haut">↑</a>
+
+</body>
+</html>

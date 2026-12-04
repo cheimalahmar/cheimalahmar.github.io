@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheima Lahmar · Développeuse web · Portfolio BUT MMI</title>
+  <meta name="description" content="Portfolio de Cheima Lahmar, développeuse web front-end et back-end en BUT MMI à Sorbonne Paris Nord. À la recherche d'un stage de 3 à 4 mois dès avril 2027.">
+  <meta name="author" content="Cheima Lahmar">
+  <link rel="canonical" href="https://cheimalahmar.github.io/">
+
+  <!-- Petite icône dans l'onglet du navigateur -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Aperçu quand on partage le lien (LinkedIn, messages…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Cheima Lahmar · Portfolio">
+  <meta property="og:title" content="Cheima Lahmar · Développeuse web · Portfolio BUT MMI">
+  <meta property="og:description" content="Portfolio de Cheima Lahmar, développeuse web front-end et back-end en BUT MMI à Sorbonne Paris Nord. À la recherche d'un stage de 3 à 4 mois dès avril 2027.">
+  <meta property="og:url" content="https://cheimalahmar.github.io/">
+  <meta property="og:image" content="https://cheimalahmar.github.io/img/apercu.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400&family=JetBrains+Mono&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer="defer"></script>
+  <script>
+    /* Appliqué tout de suite pour éviter un flash blanc en mode sombre */
+    try { if (sessionStorage.getItem('theme') === 'sombre') document.documentElement.classList.add('sombre'); } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">C<span>.</span></a>
+      <nav class="menu">
+        <a href="index.html" class="actif" data-en="Projects">Projets</a>
+        <a href="competences.html" data-en="Skills">Compétences</a>
+        <a href="a-propos.html" data-en="About">À propos</a>
+        <a href="#contact" class="menu-contact" data-en="Contact">Contact</a>
+      </nav>
+      <div class="boutons">
+        <a class="btn-contact" href="#contact" data-en="Contact me">Me contacter</a>
+        <button id="btn-langue" class="btn-langue" aria-label="Changer de langue / Change language"><span class="fr">FR</span><span class="en">EN</span></button>
+        <button id="btn-theme" class="btn-rond" aria-label="Mode clair ou sombre">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <!-- Bouton du menu sur téléphone (3 traits) -->
+        <button id="btn-menu" class="btn-rond btn-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== RIDEAU D'OUVERTURE =====
+       Caché par défaut. script.js l'affiche à la première visite de la session :
+       le nom s'écrit, puis le rideau remonte et découvre l'accueil. -->
+  <div class="rideau" id="rideau" aria-hidden="true">
+    <span class="etoile">✦</span>
+    <p class="rideau-nom">Cheima Lahmar</p>
+    <p class="rideau-sous">Portfolio · 2026</p>
+  </div>
+
+  <main>
+    <!-- ===== ACCUEIL ===== -->
+    <section class="clair accueil avec-arche" data-etape="Accueil" data-etape-en="Home">
+      <!-- Décor de fond : un grand demi-cercle (les arches en écho sont faites en CSS) -->
+      <div class="deco" aria-hidden="true"><span class="deco-cercle"></span></div>
+      <div class="conteneur">
+        <!-- Titre lu par Google et les lecteurs d'écran, caché à l'œil -->
+        <h1 class="cache-visuel">Cheima Lahmar, développeuse web front-end et back-end · BUT MMI, Sorbonne Paris Nord</h1>
+        <p class="grand-titre vague">Portfolio</p>
+        <div class="accueil-bas">
+          <div class="accueil-gauche">
+            <p class="role" data-en="Web developer">Développeuse web</p>
+            <p class="etiquette">Front-end &amp; back-end</p>
+            <p class="stage" data-en="Looking for an internship from April 2027">À la recherche d'un stage dès avril 2027</p>
+            <br>
+            <a class="defiler" href="cv/CV_Cheima_Lahmar.pdf" target="_blank" rel="noopener" data-en="My resume&nbsp;→">Mon CV&nbsp;→</a>
+          </div>
+          <div class="arche">
+            <span class="etoile">✦</span>
+            <p class="prenom vague">Cheima</p>
+            <span class="etiquette" data-en="BUT MMI · 2nd year">BUT MMI · 2e année</span>
+            <span class="etiquette">Sorbonne Paris Nord</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INTRODUCTION DES PROJETS ===== -->
+    <section class="bordeaux section intro" id="projets" data-etape="Projets" data-etape-en="Projects">
+      <div class="conteneur">
+        <span class="etoiles" aria-hidden="true">✦ ✦</span>
+        <span class="etiquette" data-en="Projects">Projets</span>
+        <h2 data-en="From need<br>to solution">Du besoin<br>à la solution</h2>
+        <p data-en="Every project starts with a need. Five ways to answer it, from strategy to code. Open a folder to explore.">Chaque projet part d'un besoin. Cinq façons d'y répondre, de la stratégie jusqu'au code. Ouvrez un dossier pour explorer.</p>
+        <!-- Accès direct : on peut aller tout de suite au dossier qui intéresse -->
+        <nav class="raccourcis" aria-label="Aller directement à un dossier">
+          <a href="#developpement"><span>01</span><b data-en="Web development">Développement web</b></a>
+          <a href="#design"><span>02</span><b data-en="Design &amp; UX">Design &amp; UX</b></a>
+          <a href="#gestion"><span>03</span><b data-en="Project management">Gestion de projet</b></a>
+          <a href="#strategie"><span>04</span><b data-en="Strategy &amp; marketing">Stratégie &amp; marketing</b></a>
+          <a href="#audiovisuel"><span>05</span><b data-en="Audiovisual">Audiovisuel</b></a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ===== LES 5 DOSSIERS (cartes qui s'empilent) ===== -->
+    <section class="clair dossiers">
+
+    <!-- Dossier 1 : Développement web -->
+    <article class="dossier creme" id="developpement" style="top: 88px" data-etape="Développement web" data-etape-en="Web development">
+      <span class="compteur">01 / 05</span>
+      <div class="conteneur">
+        <div class="texte">
+          <h2 data-en="Web development">Développement web</h2>
+          <p data-en="Answering a need with a website that works: the database, the server-side logic and the interface.">Répondre à un besoin avec un site qui fonctionne : la base de données, la logique côté serveur et l'interface.</p>
+          <!-- Sur téléphone : les projets en petites tuiles, 2 par ligne -->
+          <div class="tuiles">
+            <a class="tuile" href="projet-ascomycetes.html"><img src="img/asco-accueil.jpg" alt="" loading="lazy"><b data-en="Ascomycetes">Ascomycètes</b><small data-en="SAE 203 · 1st year · Solo project">SAE 203 · BUT1 · Projet individuel</small></a>
+            <!-- Projets en cours : pas de lien, ils ne sont pas encore finis -->
+            <p class="tuile bientot"><b>tp-front</b> <span data-en="in progress">en cours</span></p>
+            <p class="tuile bientot"><b>api-logiciels</b> <span data-en="in progress">en cours</span></p>
+            <p class="tuile bientot"><b>jeu-de-plateau</b> <span data-en="in progress">en cours</span></p>
+          </div>
+        </div>
+        <div class="cote-terminal">
+<p class="aide" data-en="Click a project to read its README">Cliquez sur un projet pour lire son README</p>
+          <div class="terminal">
+            <div class="terminal-barre"><i></i><i></i><i></i><span>~/projets/developpement — cheima</span></div>
+            <div class="terminal-contenu">
+              <p class="commande" data-tape="ls"></p>
+              <div class="liste">
+                <button class="fichier indice" data-projet="ascomycetes"><span><img class="mini" src="img/asco-accueil.jpg" alt="">ascomycetes/</span><small data-en="SAE 203 · 1st year · Solo project">SAE 203 · BUT1 · Projet individuel</small></button>
+                <!-- Projets en cours : ce ne sont pas des boutons, on ne peut pas cliquer -->
+                <p class="bientot"><span>tp-front/<small data-en="My front-end web development labs">Mes TP de développement front</small></span><em data-en="in progress · January 2027">en cours · janvier 2027</em></p>
+                <p class="bientot"><span>api-logiciels/<small data-en="A PHP application, from CRUD to a REST API">Une application PHP, du CRUD à l'API REST</small></span><em data-en="in progress · January 2027">en cours · janvier 2027</em></p>
+                <p class="bientot"><span>jeu-de-plateau/<small data-en="A board game in PHP · final project">Jeu de plateau en PHP · projet final R313</small></span><em data-en="in progress · January 2027">en cours · janvier 2027</em></p>
+              </div>
+              <p class="commande cat" hidden></p>
+              <div class="readme" data-readme="ascomycetes" hidden>
+                <div>
+                  <p class="sortie"># Ascomycètes<br><span data-en="An information website about Ascomycetes, the largest group of fungi, which I designed and coded on my own, from A to Z, in one intensive week.">Un site d'information sur les Ascomycètes, le plus grand groupe de champignons, que j'ai conçu et codé seule, de A à Z, en une semaine intensive.</span></p>
+                  <a class="ouvrir" href="projet-ascomycetes.html">ouvrir ascomycetes →</a>
+                </div>
+              </div>
+              <p class="commande invite"><span class="curseur"></span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Dossier 2 : Design &amp; UX -->
+    <article class="dossier bordeaux inverse" id="design" style="top: 102px" data-etape="Design" data-etape-en="Design">
+      <span class="compteur">02 / 05</span>
+      <div class="conteneur">
+        <div class="texte">
+          <h2 data-en="Design &amp; UX">Design &amp; UX</h2>
+          <p data-en="Designing clear interfaces, so that every visitor understands the site right away.">Concevoir des interfaces claires, pour que chaque visiteur comprenne le site du premier coup.</p>
+          <!-- Sur téléphone : les projets en petites tuiles, 2 par ligne -->
+          <div class="tuiles">
+            <a class="tuile" href="projet-educati-on-maquettes.html"><img src="img/educ-ecran2.jpg" alt="" loading="lazy"><b data-en="Educati'ON ! · Mockups">Educati'ON ! · Maquettes</b><small data-en="Mobile mockups · SAE 302">Maquettes mobiles · SAE 302</small></a>
+            <a class="tuile" href="projet-pass-droit-affiches.html"><img src="img/pd-planche.jpg" alt="" loading="lazy"><b data-en="Pass Droit · Posters">Pass Droit · Affiches</b><small data-en="Mood board and posters · SAE 106">Planche tendance et affiches · SAE 106</small></a>
+          </div>
+        </div>
+        <div class="cote-terminal">
+<p class="aide" data-en="Click a project to read its README">Cliquez sur un projet pour lire son README</p>
+          <div class="terminal">
+            <div class="terminal-barre"><i></i><i></i><i></i><span>~/projets/design — cheima</span></div>
+            <div class="terminal-contenu">
+              <p class="commande" data-tape="ls"></p>
+              <div class="liste">
+                <button class="fichier indice" data-projet="educati-on-maquettes"><span><img class="mini" src="img/educ-ecran2.jpg" alt="">educati-on-maquettes/</span><small data-en="Mobile mockups · SAE 302">Maquettes mobiles · SAE 302</small></button>
+                <button class="fichier" data-projet="pass-droit-affiches"><span><img class="mini" src="img/pd-planche.jpg" alt="">pass-droit-affiches/</span><small data-en="Mood board and posters · SAE 106">Planche tendance et affiches · SAE 106</small></button>
+              </div>
+              <p class="commande cat" hidden></p>
+              <div class="readme" data-readme="educati-on-maquettes" hidden>
+                <div>
+                  <p class="sortie"># Educati'ON ! · Maquettes<br><span data-en="Mobile mockups for Educati'ON !, an NGO we designed as a team to help 15-26 year-olds choose their path, up to enrolling on Parcoursup or Mon Master.">Les maquettes mobiles d'Educati'ON !, une ONG imaginée en équipe pour aider les 15-26 ans à s'orienter, jusqu'à leur inscription sur Parcoursup ou Mon Master.</span></p>
+                  <a class="ouvrir" href="projet-educati-on-maquettes.html">ouvrir educati-on-maquettes →</a>
+                </div>
+              </div>
+              <div class="readme" data-readme="pass-droit-affiches" hidden>
+                <div>
+                  <p class="sortie"># Pass Droit · Affiches<br><span data-en="The poster campaign for Pass Droit, a service created by our fictional agency Gokō to make the law accessible to young people.">La campagne d'affichage de Pass Droit, un service imaginé par notre agence fictive Gokō pour rendre le droit accessible aux jeunes.</span></p>
+                  <a class="ouvrir" href="projet-pass-droit-affiches.html">ouvrir pass-droit-affiches →</a>
+                </div>
+              </div>
+              <p class="commande invite"><span class="curseur"></span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Dossier 3 : Gestion de projet -->
+    <article class="dossier creme" id="gestion" style="top: 116px" data-etape="Gestion de projet" data-etape-en="Project management">
+      <span class="compteur">03 / 05</span>
+      <div class="conteneur">
+        <div class="texte">
+          <h2 data-en="Project management">Gestion de projet</h2>
+          <p data-en="Breaking down the work, sharing tasks and moving forward together until delivery.">Découper le travail, répartir les tâches et avancer ensemble jusqu'au rendu.</p>
+          <!-- Sur téléphone : les projets en petites tuiles, 2 par ligne -->
+          <div class="tuiles">
+            <a class="tuile" href="projet-reseau-alumni.html"><img src="img/alumni.jpg" alt="" loading="lazy"><b data-en="Alumni Network">Réseau Alumni</b><small data-en="Project management course · 2nd year · In progress">Ressource Gestion de projet · BUT2 · En cours</small></a>
+          </div>
+        </div>
+        <div class="cote-terminal">
+<p class="aide" data-en="Click a project to read its README">Cliquez sur un projet pour lire son README</p>
+          <div class="terminal">
+            <div class="terminal-barre"><i></i><i></i><i></i><span>~/projets/gestion — cheima</span></div>
+            <div class="terminal-contenu">
+              <p class="commande" data-tape="ls"></p>
+              <div class="liste">
+                <button class="fichier indice" data-projet="reseau-alumni"><span><img class="mini" src="img/alumni.jpg" alt="">reseau-alumni/</span><small data-en="Project management course · 2nd year · In progress">Ressource Gestion de projet · BUT2 · En cours</small></button>
+              </div>
+              <p class="commande cat" hidden></p>
+              <div class="readme" data-readme="reseau-alumni" hidden>
+                <div>
+                  <p class="sortie"># Réseau Alumni<br><span data-en="A platform for IUT de Bobigny connecting students, graduates, staff and companies: social network, showcase site and CRM.">Une plateforme pour l'IUT de Bobigny qui relie étudiants, diplômés, personnel et entreprises : réseau social, site vitrine et CRM.</span></p>
+                  <a class="ouvrir" href="projet-reseau-alumni.html">ouvrir reseau-alumni →</a>
+                </div>
+              </div>
+              <p class="commande invite"><span class="curseur"></span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Dossier 4 : Stratégie &amp; marketing -->
+    <article class="dossier bordeaux inverse" id="strategie" style="top: 130px" data-etape="Stratégie" data-etape-en="Strategy">
+      <span class="compteur">04 / 05</span>
+      <div class="conteneur">
+        <div class="texte">
+          <h2 data-en="Strategy &amp; marketing">Stratégie &amp; marketing</h2>
+          <p data-en="Understanding a target audience and its expectations before designing anything.">Comprendre une cible et ses attentes avant de concevoir quoi que ce soit.</p>
+          <!-- Sur téléphone : les projets en petites tuiles, 2 par ligne -->
+          <div class="tuiles">
+            <a class="tuile" href="projet-pass-droit.html"><img src="img/pd-rs2.jpg" alt="" loading="lazy"><b data-en="Pass Droit · Strategy">Pass Droit · Stratégie</b><small data-en="Communication strategy · SAE 106">Stratégie de communication · SAE 106</small></a>
+            <a class="tuile" href="projet-pass-droit-questionnaire.html"><img src="img/pd-quest1.jpg" alt="" loading="lazy"><b data-en="Pass Droit · Survey">Pass Droit · Questionnaire</b><small data-en="Quantitative survey · SAE 106">Étude quantitative · SAE 106</small></a>
+            <a class="tuile" href="projet-pass-culture.html"><img src="img/pass-culture.jpg" alt="" loading="lazy"><b data-en="Pass Culture study">Enquête Pass Culture</b><small data-en="Qualitative study · SAE 201">Étude qualitative · SAE 201</small></a>
+          </div>
+        </div>
+        <div class="cote-terminal">
+<p class="aide" data-en="Click a project to read its README">Cliquez sur un projet pour lire son README</p>
+          <div class="terminal">
+            <div class="terminal-barre"><i></i><i></i><i></i><span>~/projets/strategie — cheima</span></div>
+            <div class="terminal-contenu">
+              <p class="commande" data-tape="ls"></p>
+              <div class="liste">
+                <button class="fichier indice" data-projet="pass-droit"><span><img class="mini" src="img/pd-rs2.jpg" alt="">pass-droit/</span><small data-en="Communication strategy · SAE 106">Stratégie de communication · SAE 106</small></button>
+                <button class="fichier" data-projet="pass-droit-questionnaire"><span><img class="mini" src="img/pd-quest1.jpg" alt="">pass-droit-questionnaire/</span><small data-en="Quantitative survey · SAE 106">Étude quantitative · SAE 106</small></button>
+                <button class="fichier" data-projet="pass-culture"><span><img class="mini" src="img/pass-culture.jpg" alt="">pass-culture/</span><small data-en="Qualitative study · SAE 201">Étude qualitative · SAE 201</small></button>
+              </div>
+              <p class="commande cat" hidden></p>
+              <div class="readme" data-readme="pass-droit" hidden>
+                <div>
+                  <p class="sortie"># Pass Droit · Stratégie<br><span data-en="With our fictional agency Gokō, we created Pass Droit: a service modelled on the Pass Culture to make the law clear for 18-25 year-olds.">Avec notre agence fictive Gokō, nous avons imaginé Pass Droit : un service sur le modèle du Pass Culture pour rendre le droit clair aux 18-25 ans.</span></p>
+                  <a class="ouvrir" href="projet-pass-droit.html">ouvrir pass-droit →</a>
+                </div>
+              </div>
+              <div class="readme" data-readme="pass-droit-questionnaire" hidden>
+                <div>
+                  <p class="sortie"># Pass Droit · Questionnaire<br><span data-en="An anonymous online survey of students, to build Pass Droit on real needs: harassment, gender-based and sexual violence, access to help.">Un questionnaire en ligne et anonyme auprès des étudiants, pour construire Pass Droit sur de vrais besoins : harcèlement, violences sexistes et sexuelles, accès à l'aide.</span></p>
+                  <a class="ouvrir" href="projet-pass-droit-questionnaire.html">ouvrir pass-droit-questionnaire →</a>
+                </div>
+              </div>
+              <div class="readme" data-readme="pass-culture" hidden>
+                <div>
+                  <p class="sortie"># Enquête Pass Culture<br><span data-en="A qualitative study by seven students: how young people discover and use the Pass Culture, and what they would change.">Une enquête qualitative à sept étudiants : comment les jeunes découvrent et utilisent le Pass Culture, et ce qu'ils voudraient changer.</span></p>
+                  <a class="ouvrir" href="projet-pass-culture.html">ouvrir pass-culture →</a>
+                </div>
+              </div>
+              <p class="commande invite"><span class="curseur"></span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Dossier 5 : Audiovisuel -->
+    <article class="dossier creme" id="audiovisuel" style="top: 144px" data-etape="Audiovisuel" data-etape-en="Audiovisual">
+      <span class="compteur">05 / 05</span>
+      <div class="conteneur">
+        <div class="texte">
+          <h2 data-en="Audiovisual">Audiovisuel</h2>
+          <p data-en="Telling stories with images: photo, video and layout.">Raconter en images : photo, vidéo et mise en page.</p>
+          <!-- Sur téléphone : les projets en petites tuiles, 2 par ligne -->
+          <div class="tuiles">
+            <a class="tuile" href="projet-le-phenix.html"><img src="img/phenix-affiche.jpg" alt="" loading="lazy"><b data-en="Le Phœnix">Le Phœnix</b><small data-en="Documentary portrait · SAE 104">Portrait documentaire · SAE 104</small></a>
+            <a class="tuile" href="projet-educati-on.html"><img src="img/educ-p1.jpg" alt="" loading="lazy"><b data-en="Educati'ON !">Educati'ON !</b><small data-en="TikTok video · SAE 302">Vidéo TikTok · SAE 302</small></a>
+          </div>
+        </div>
+        <div class="cote-terminal">
+<p class="aide" data-en="Click a project to read its README">Cliquez sur un projet pour lire son README</p>
+          <div class="terminal">
+            <div class="terminal-barre"><i></i><i></i><i></i><span>~/projets/audiovisuel — cheima</span></div>
+            <div class="terminal-contenu">
+              <p class="commande" data-tape="ls"></p>
+              <div class="liste">
+                <button class="fichier indice" data-projet="le-phenix"><span><img class="mini" src="img/phenix-affiche.jpg" alt="">le-phenix/</span><small data-en="Documentary portrait · SAE 104">Portrait documentaire · SAE 104</small></button>
+                <button class="fichier" data-projet="educati-on"><span><img class="mini" src="img/educ-p1.jpg" alt="">educati-on/</span><small data-en="TikTok video · SAE 302">Vidéo TikTok · SAE 302</small></button>
+              </div>
+              <p class="commande cat" hidden></p>
+              <div class="readme" data-readme="le-phenix" hidden>
+                <div>
+                  <p class="sortie"># Le Phœnix<br><span data-en="A 5-to-7-minute documentary portrait, made as a team of four, about Islam, an MMI student with an unusual path: a story of resilience.">Un portrait documentaire de 5 à 7 minutes, en équipe de quatre, sur Islam, étudiant en MMI au parcours atypique : un récit de résilience.</span></p>
+                  <a class="ouvrir" href="projet-le-phenix.html">ouvrir le-phenix →</a>
+                </div>
+              </div>
+              <div class="readme" data-readme="educati-on" hidden>
+                <div>
+                  <p class="sortie"># Educati'ON !<br><span data-en="A TikTok video to promote Educati'ON ! to high-school students stressed by Parcoursup, with a friendly tone.">Une vidéo TikTok pour faire connaître Educati'ON ! auprès des lycéens stressés par Parcoursup, avec un ton proche.</span></p>
+                  <a class="ouvrir" href="projet-educati-on.html">ouvrir educati-on →</a>
+                </div>
+              </div>
+              <p class="commande invite"><span class="curseur"></span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    </section>
+  </main>
+
+  <!-- ===== PIED DE PAGE : CONTACT ===== -->
+  <footer class="bordeaux pied" id="contact" data-etape="Contact">
+    <div class="conteneur">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div><span class="etiquette" data-en="Email">Mail</span><p><a href="mailto:cheimalahmar@icloud.com?subject=Contact%20depuis%20votre%20portfolio">cheimalahmar@icloud.com</a></p></div>
+        <div><span class="etiquette" data-en="Phone">Téléphone</span><p><a href="tel:+33621035129">06 21 03 51 29</a></p></div>
+        <div><span class="etiquette">LinkedIn</span><p><a href="https://www.linkedin.com/in/cheima-lahmar-089190339" target="_blank" rel="noopener">Cheima Lahmar</a></p></div>
+        <div><span class="etiquette">GitHub</span><p><a href="https://github.com/cheimalahmar" target="_blank" rel="noopener">cheimalahmar</a></p></div>
+        <div><span class="etiquette" data-en="Based in">Basée à</span><p data-en="Montreuil · Paris area">Montreuil · Île-de-France</p></div>
+        <div><span class="etiquette" data-en="Available">Disponible</span><p data-en="Internship from April 2027">Stage dès avril 2027</p></div>
+      </div>
+
+      <!-- Formulaire de contact : le message est envoyé à Formspree, qui me le transfère par mail -->
+      <form class="formulaire" id="formulaire" action="https://formspree.io/f/myejgeov" method="POST">
+        <p class="etiquette" data-en="Or write to me here">Ou écrivez-moi ici</p>
+        <div class="champs">
+          <label>
+            <span data-en="Your name">Votre nom</span>
+            <input type="text" name="nom" autocomplete="name" placeholder="Prénom Nom" required>
+          </label>
+          <label>
+            <span data-en="Your email">Votre mail</span>
+            <input type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr" required>
+          </label>
+        </div>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Bonjour Cheima, …" required></textarea>
+        </label>
+        <!-- Objet du mail que je reçois -->
+        <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+        <!-- Piège anti-robots : champ invisible, les humains le laissent vide -->
+        <input type="text" name="_gotcha" class="piege" tabindex="-1" autocomplete="off">
+        <button type="submit" class="bouton" data-en="Send →">Envoyer →</button>
+        <!-- Message affiché après l'envoi (rempli par script.js) -->
+        <p class="retour-formulaire" aria-live="polite"></p>
+        <!-- Données personnelles (RGPD) -->
+        <p class="rgpd" data-en="Your name and email are only used to reply to you. They are never shared. &lt;a href='mentions-legales.html#donnees'&gt;Learn more&lt;/a&gt;">Votre nom et votre mail servent uniquement à vous répondre. Ils ne sont jamais partagés. <a href="mentions-legales.html#donnees">En savoir plus</a></p>
+      </form>
+      <div class="cercle" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="rond" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+          <text fill="currentColor" font-size="11.5" font-family="Jost, Arial, sans-serif"><textPath href="#rond" textLength="500" lengthAdjust="spacing">BUT MMI ✦ SORBONNE PARIS NORD ✦ DÉVELOPPEMENT WEB ✦</textPath></text>
+        </svg>
+        <b>C</b>
+      </div>
+    </div>
+    <div class="bas-de-page">
+      <div class="conteneur"><span>Cheima Lahmar</span><a href="mentions-legales.html" data-en="Legal notice">Mentions légales</a><span>Portfolio · 2026</span></div>
+    </div>
+  </footer>
+
+  <!-- Bouton pour remonter en haut de la page -->
+  <a href="#" class="haut" id="haut" aria-label="Retour en haut">↑</a>
+
+</body>
+</html>

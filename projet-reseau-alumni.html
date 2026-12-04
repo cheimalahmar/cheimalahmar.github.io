@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr" data-domaine="gestion">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Réseau Alumni · Gestion de projet · Cheima Lahmar</title>
+  <meta name="description" content="Réseau Alumni (Ressource Gestion de projet · BUT2 · En cours) : Une plateforme pour l'IUT de Bobigny qui relie étudiants, diplômés, personnel et entreprises : réseau social, site vitrine et CRM. Projet de Cheima Lahmar, étudiante en BUT MMI à Sorbonne Paris Nord.">
+  <meta name="author" content="Cheima Lahmar">
+  <link rel="canonical" href="https://cheimalahmar.github.io/projet-reseau-alumni.html">
+
+  <!-- Petite icône dans l'onglet du navigateur -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Aperçu quand on partage le lien (LinkedIn, messages…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Cheima Lahmar · Portfolio">
+  <meta property="og:title" content="Réseau Alumni · Gestion de projet · Cheima Lahmar">
+  <meta property="og:description" content="Réseau Alumni (Ressource Gestion de projet · BUT2 · En cours) : Une plateforme pour l'IUT de Bobigny qui relie étudiants, diplômés, personnel et entreprises : réseau social, site vitrine et CRM. Projet de Cheima Lahmar, étudiante en BUT MMI à Sorbonne Paris Nord.">
+  <meta property="og:url" content="https://cheimalahmar.github.io/projet-reseau-alumni.html">
+  <meta property="og:image" content="https://cheimalahmar.github.io/img/apercu.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400&family=JetBrains+Mono&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer="defer"></script>
+  <script>
+    /* Appliqué tout de suite pour éviter un flash blanc en mode sombre */
+    try { if (sessionStorage.getItem('theme') === 'sombre') document.documentElement.classList.add('sombre'); } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">C<span>.</span></a>
+      <nav class="menu">
+        <a href="index.html" class="actif" data-en="Projects">Projets</a>
+        <a href="competences.html" data-en="Skills">Compétences</a>
+        <a href="a-propos.html" data-en="About">À propos</a>
+        <a href="#contact" class="menu-contact" data-en="Contact">Contact</a>
+      </nav>
+      <div class="boutons">
+        <a class="btn-contact" href="#contact" data-en="Contact me">Me contacter</a>
+        <button id="btn-langue" class="btn-langue" aria-label="Changer de langue / Change language"><span class="fr">FR</span><span class="en">EN</span></button>
+        <button id="btn-theme" class="btn-rond" aria-label="Mode clair ou sombre">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <!-- Bouton du menu sur téléphone (3 traits) -->
+        <button id="btn-menu" class="btn-rond btn-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== TITRE DU PROJET ===== -->
+    <section class="clair section projet-titre" data-etape="Projet" data-etape-en="Project">
+      <div class="conteneur">
+        <!-- Retour vers le dossier d'où l'on vient sur l'accueil -->
+        <a class="retour" href="index.html#gestion" data-en="← Back to Project management">← Retour à Gestion de projet</a>
+        <h1 data-en="Alumni Network">Réseau Alumni</h1>
+        <p class="sous-titre" data-en="Project management course · 2nd year · In progress">Ressource Gestion de projet · BUT2 · En cours</p>
+        <!-- La compétence que montre ce projet -->
+        <p class="competence-projet"><span data-en="Organise">Organiser</span><em data-en="Breaking down the work, sharing tasks and moving forward together until delivery.">Découper le travail, répartir les tâches et avancer ensemble jusqu'au rendu.</em></p>
+      </div>
+    </section>
+
+    <!-- ===== IMAGE ===== -->
+    <section class="clair projet-image">
+      <div class="conteneur"><img src="img/alumni.jpg" alt="Les six étapes du projet, du cadrage à la clôture : le projet en est à la conception"></div>
+    </section>
+
+    <!-- ===== DESCRIPTION ===== -->
+    <section class="clair section" data-etape="Détails" data-etape-en="Details">
+      <div class="conteneur">
+        <div class="blocs">
+          <div>
+            <h3 data-en="The project">Le projet</h3>
+            <p data-en="This year, in project management, we have to build a platform for IUT de Bobigny: a social network, a showcase site and a contact-management tool (CRM) all in one, connecting students, graduates, staff and companies. The teacher plays the client, with a real brief.">Cette année, en gestion de projet, on doit créer une plateforme pour l'IUT de Bobigny : à la fois un réseau social, un site vitrine et un outil de suivi des contacts (CRM), pour relier étudiants, diplômés, personnel et entreprises. Le professeur joue le client, avec un vrai cahier des charges.</p>
+          </div>
+          <div>
+            <h3 data-en="My role: project lead">Mon rôle : cheffe de projet</h3>
+            <p data-en="There are seven of us from three different tracks, and I am the project lead. I assigned roles based on what each person does best, I act as the link with the client and I handle the big-picture deliverables: the thirteen functional specs, the site map, the database, the schedule and the budget.">Nous sommes sept, venus de trois parcours différents, et je suis cheffe de projet. J'ai réparti les rôles selon ce que chacun sait faire, je fais le lien avec le client et je m'occupe des livrables qui demandent une vue d'ensemble : les treize fiches de spécifications, l'arborescence, la base de données, le planning et le budget.</p>
+          </div>
+          <div>
+            <h3 data-en="How I organise the team">Comment j'organise l'équipe</h3>
+            <p data-en="I chose an agile method: we move forward in small steps of about a week, check with the client, fix, then carry on. Everything is in a Gantt chart. Miro is our dashboard: it shows every task, who is on it and how far along it is. After each client meeting, I send a short report: who does what, and by when.">J'ai choisi une méthode agile : on avance par petites étapes d'environ une semaine, on vérifie avec le client, on corrige, puis on continue. Tout est dans un diagramme de Gantt. Miro est notre tableau de bord : on y voit toutes les tâches, qui s'en occupe et où elles en sont. Après chaque point avec le client, j'envoie un compte rendu court : qui fait quoi, et pour quand.</p>
+          </div>
+          <div>
+            <h3 data-en="When things don&#x27;t go to plan">Quand tout ne se passe pas comme prévu</h3>
+            <p data-en="With the university blockades, many students dropped out and time ran short. I first clarified what the client really expected, then we prioritised the home page, and I split the work into shorter tasks. The project is still on schedule. My takeaway: a project lead has to adapt; when the plan stops working, you change the organisation rather than fall behind.">Avec les blocus, beaucoup d'étudiants ont décroché et le temps a manqué. J'ai d'abord clarifié ce que le client attendait vraiment, puis on a priorisé la page d'accueil, et j'ai découpé le travail en tâches plus courtes. Le projet reste dans les temps. J'en retiens qu'une cheffe de projet doit savoir s'adapter : quand le plan ne marche plus, on change d'organisation plutôt que de prendre du retard.</p>
+          </div>
+          <div>
+            <h3 data-en="What I can do">Ce que je sais faire</h3>
+            <p data-en="Lead a team, communicate with a client and stay on course when things go wrong.">Piloter une équipe, communiquer avec un client et garder le cap quand il y a des imprévus.</p>
+          </div>
+          <div>
+            <h3 data-en="Tools &amp; methods">Outils &amp; méthodes</h3>
+            <div class="puces"><span data-en="Project management">Gestion de projet</span><span data-en="Agile method">Méthode agile</span><span data-en="Gantt chart">Diagramme de Gantt</span><span>Miro</span><span>Figma</span><span>Teams</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== PROJET PRÉCÉDENT / SUIVANT ===== -->
+    <section class="clair" style="padding-bottom:64px">
+      <div class="conteneur projet-nav"><a href="projet-pass-droit-affiches.html">← Pass Droit · Affiches</a><a href="projet-pass-droit.html">Pass Droit · Stratégie →</a></div>
+    </section>
+  </main>
+
+  <!-- ===== PIED DE PAGE : CONTACT ===== -->
+  <footer class="bordeaux pied" id="contact" data-etape="Contact">
+    <div class="conteneur">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div><span class="etiquette" data-en="Email">Mail</span><p><a href="mailto:cheimalahmar@icloud.com?subject=Contact%20depuis%20votre%20portfolio">cheimalahmar@icloud.com</a></p></div>
+        <div><span class="etiquette" data-en="Phone">Téléphone</span><p><a href="tel:+33621035129">06 21 03 51 29</a></p></div>
+        <div><span class="etiquette">LinkedIn</span><p><a href="https://www.linkedin.com/in/cheima-lahmar-089190339" target="_blank" rel="noopener">Cheima Lahmar</a></p></div>
+        <div><span class="etiquette">GitHub</span><p><a href="https://github.com/cheimalahmar" target="_blank" rel="noopener">cheimalahmar</a></p></div>
+        <div><span class="etiquette" data-en="Based in">Basée à</span><p data-en="Montreuil · Paris area">Montreuil · Île-de-France</p></div>
+        <div><span class="etiquette" data-en="Available">Disponible</span><p data-en="Internship from April 2027">Stage dès avril 2027</p></div>
+      </div>
+
+      <!-- Formulaire de contact : le message est envoyé à Formspree, qui me le transfère par mail -->
+      <form class="formulaire" id="formulaire" action="https://formspree.io/f/myejgeov" method="POST">
+        <p class="etiquette" data-en="Or write to me here">Ou écrivez-moi ici</p>
+        <div class="champs">
+          <label>
+            <span data-en="Your name">Votre nom</span>
+            <input type="text" name="nom" autocomplete="name" placeholder="Prénom Nom" required>
+          </label>
+          <label>
+            <span data-en="Your email">Votre mail</span>
+            <input type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr" required>
+          </label>
+        </div>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Bonjour Cheima, …" required></textarea>
+        </label>
+        <!-- Objet du mail que je reçois -->
+        <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+        <!-- Piège anti-robots : champ invisible, les humains le laissent vide -->
+        <input type="text" name="_gotcha" class="piege" tabindex="-1" autocomplete="off">
+        <button type="submit" class="bouton" data-en="Send →">Envoyer →</button>
+        <!-- Message affiché après l'envoi (rempli par script.js) -->
+        <p class="retour-formulaire" aria-live="polite"></p>
+        <!-- Données personnelles (RGPD) -->
+        <p class="rgpd" data-en="Your name and email are only used to reply to you. They are never shared. &lt;a href='mentions-legales.html#donnees'&gt;Learn more&lt;/a&gt;">Votre nom et votre mail servent uniquement à vous répondre. Ils ne sont jamais partagés. <a href="mentions-legales.html#donnees">En savoir plus</a></p>
+      </form>
+      <div class="cercle" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="rond" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+          <text fill="currentColor" font-size="11.5" font-family="Jost, Arial, sans-serif"><textPath href="#rond" textLength="500" lengthAdjust="spacing">BUT MMI ✦ SORBONNE PARIS NORD ✦ DÉVELOPPEMENT WEB ✦</textPath></text>
+        </svg>
+        <b>C</b>
+      </div>
+    </div>
+    <div class="bas-de-page">
+      <div class="conteneur"><span>Cheima Lahmar</span><a href="mentions-legales.html" data-en="Legal notice">Mentions légales</a><span>Portfolio · 2026</span></div>
+    </div>
+  </footer>
+
+  <!-- Bouton pour remonter en haut de la page -->
+  <a href="#" class="haut" id="haut" aria-label="Retour en haut">↑</a>
+
+</body>
+</html>

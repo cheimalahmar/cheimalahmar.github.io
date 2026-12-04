@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page introuvable · Cheima Lahmar</title>
+  <meta name="description" content="Cette page n'existe pas. Retour au portfolio de Cheima Lahmar.">
+  <meta name="author" content="Cheima Lahmar">
+  <link rel="canonical" href="https://cheimalahmar.github.io/404.html">
+
+  <!-- Petite icône dans l'onglet du navigateur -->
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Aperçu quand on partage le lien (LinkedIn, messages…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Cheima Lahmar · Portfolio">
+  <meta property="og:title" content="Page introuvable · Cheima Lahmar">
+  <meta property="og:description" content="Cette page n'existe pas. Retour au portfolio de Cheima Lahmar.">
+  <meta name="robots" content="noindex">
+  <meta property="og:url" content="https://cheimalahmar.github.io/404.html">
+  <meta property="og:image" content="https://cheimalahmar.github.io/img/apercu.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400&family=JetBrains+Mono&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/script.js" defer="defer"></script>
+  <script>
+    /* Appliqué tout de suite pour éviter un flash blanc en mode sombre */
+    try { if (sessionStorage.getItem('theme') === 'sombre') document.documentElement.classList.add('sombre'); } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="/index.html">C<span>.</span></a>
+      <nav class="menu">
+        <a href="/index.html" data-en="Projects">Projets</a>
+        <a href="/competences.html" data-en="Skills">Compétences</a>
+        <a href="/a-propos.html" data-en="About">À propos</a>
+        <a href="#contact" class="menu-contact" data-en="Contact">Contact</a>
+      </nav>
+      <div class="boutons">
+        <a class="btn-contact" href="#contact" data-en="Contact me">Me contacter</a>
+        <button id="btn-langue" class="btn-langue" aria-label="Changer de langue / Change language"><span class="fr">FR</span><span class="en">EN</span></button>
+        <button id="btn-theme" class="btn-rond" aria-label="Mode clair ou sombre">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <!-- Bouton du menu sur téléphone (3 traits) -->
+        <button id="btn-menu" class="btn-rond btn-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="clair section erreur" data-etape="Page introuvable" data-etape-en="Page not found">
+      <div class="conteneur">
+        <p class="erreur-code">404</p>
+        <h1 data-en="This page doesn't exist">Cette page n'existe pas</h1>
+        <p data-en="The address may be wrong, or the page has moved. Let's go back to the projects.">L'adresse est peut-être mal écrite, ou la page a changé de place. Revenons aux projets.</p>
+        <a class="bouton-clair" href="/index.html" data-en="Back to home →">Retour à l'accueil →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PIED DE PAGE : CONTACT ===== -->
+  <footer class="bordeaux pied" id="contact" data-etape="Contact">
+    <div class="conteneur">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div><span class="etiquette" data-en="Email">Mail</span><p><a href="mailto:cheimalahmar@icloud.com?subject=Contact%20depuis%20votre%20portfolio">cheimalahmar@icloud.com</a></p></div>
+        <div><span class="etiquette" data-en="Phone">Téléphone</span><p><a href="tel:+33621035129">06 21 03 51 29</a></p></div>
+        <div><span class="etiquette">LinkedIn</span><p><a href="https://www.linkedin.com/in/cheima-lahmar-089190339" target="_blank" rel="noopener">Cheima Lahmar</a></p></div>
+        <div><span class="etiquette">GitHub</span><p><a href="https://github.com/cheimalahmar" target="_blank" rel="noopener">cheimalahmar</a></p></div>
+        <div><span class="etiquette" data-en="Based in">Basée à</span><p data-en="Montreuil · Paris area">Montreuil · Île-de-France</p></div>
+        <div><span class="etiquette" data-en="Available">Disponible</span><p data-en="Internship from April 2027">Stage dès avril 2027</p></div>
+      </div>
+
+      <!-- Formulaire de contact : le message est envoyé à Formspree, qui me le transfère par mail -->
+      <form class="formulaire" id="formulaire" action="https://formspree.io/f/myejgeov" method="POST">
+        <p class="etiquette" data-en="Or write to me here">Ou écrivez-moi ici</p>
+        <div class="champs">
+          <label>
+            <span data-en="Your name">Votre nom</span>
+            <input type="text" name="nom" autocomplete="name" placeholder="Prénom Nom" required>
+          </label>
+          <label>
+            <span data-en="Your email">Votre mail</span>
+            <input type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr" required>
+          </label>
+        </div>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Bonjour Cheima, …" required></textarea>
+        </label>
+        <!-- Objet du mail que je reçois -->
+        <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+        <!-- Piège anti-robots : champ invisible, les humains le laissent vide -->
+        <input type="text" name="_gotcha" class="piege" tabindex="-1" autocomplete="off">
+        <button type="submit" class="bouton" data-en="Send →">Envoyer →</button>
+        <!-- Message affiché après l'envoi (rempli par script.js) -->
+        <p class="retour-formulaire" aria-live="polite"></p>
+        <!-- Données personnelles (RGPD) -->
+        <p class="rgpd" data-en="Your name and email are only used to reply to you. They are never shared. &lt;a href='mentions-legales.html#donnees'&gt;Learn more&lt;/a&gt;">Votre nom et votre mail servent uniquement à vous répondre. Ils ne sont jamais partagés. <a href="/mentions-legales.html#donnees">En savoir plus</a></p>
+      </form>
+      <div class="cercle" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="rond" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+          <text fill="currentColor" font-size="11.5" font-family="Jost, Arial, sans-serif"><textPath href="#rond" textLength="500" lengthAdjust="spacing">BUT MMI ✦ SORBONNE PARIS NORD ✦ DÉVELOPPEMENT WEB ✦</textPath></text>
+        </svg>
+        <b>C</b>
+      </div>
+    </div>
+    <div class="bas-de-page">
+      <div class="conteneur"><span>Cheima Lahmar</span><a href="/mentions-legales.html" data-en="Legal notice">Mentions légales</a><span>Portfolio · 2026</span></div>
+    </div>
+  </footer>
+
+  <!-- Bouton pour remonter en haut de la page -->
+  <a href="#" class="haut" id="haut" aria-label="Retour en haut">↑</a>
+
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compétences · Cheima Lahmar</title>
+  <meta name="description" content="Compétences de Cheima Lahmar, étudiante en BUT MMI à Sorbonne Paris Nord : front-end, back-end, design et UX, gestion de projet, stratégie de communication et audiovisuel.">
+  <meta name="author" content="Cheima Lahmar">
+  <link rel="canonical" href="https://cheimalahmar.github.io/competences.html">
+
+  <!-- Petite icône dans l'onglet du navigateur -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Aperçu quand on partage le lien (LinkedIn, messages…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Cheima Lahmar · Portfolio">
+  <meta property="og:title" content="Compétences · Cheima Lahmar">
+  <meta property="og:description" content="Compétences de Cheima Lahmar, étudiante en BUT MMI à Sorbonne Paris Nord : front-end, back-end, design et UX, gestion de projet, stratégie de communication et audiovisuel.">
+  <meta property="og:url" content="https://cheimalahmar.github.io/competences.html">
+  <meta property="og:image" content="https://cheimalahmar.github.io/img/apercu.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400&family=JetBrains+Mono&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer="defer"></script>
+  <script>
+    /* Appliqué tout de suite pour éviter un flash blanc en mode sombre */
+    try { if (sessionStorage.getItem('theme') === 'sombre') document.documentElement.classList.add('sombre'); } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">C<span>.</span></a>
+      <nav class="menu">
+        <a href="index.html" data-en="Projects">Projets</a>
+        <a href="competences.html" class="actif" data-en="Skills">Compétences</a>
+        <a href="a-propos.html" data-en="About">À propos</a>
+        <a href="#contact" class="menu-contact" data-en="Contact">Contact</a>
+      </nav>
+      <div class="boutons">
+        <a class="btn-contact" href="#contact" data-en="Contact me">Me contacter</a>
+        <button id="btn-langue" class="btn-langue" aria-label="Changer de langue / Change language"><span class="fr">FR</span><span class="en">EN</span></button>
+        <button id="btn-theme" class="btn-rond" aria-label="Mode clair ou sombre">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <!-- Bouton du menu sur téléphone (3 traits) -->
+        <button id="btn-menu" class="btn-rond btn-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== TITRE ===== -->
+    <section class="clair accueil" data-etape="Compétences" data-etape-en="Skills">
+      <div class="conteneur">
+        <div class="accueil-haut etiquette">
+          <span data-en="Web development">Développement web</span>
+          <span data-en="Multidisciplinary MMI profile">Profil MMI pluridisciplinaire</span>
+        </div>
+        <h1 class="grand-titre moyen vague" data-en="Skills">Compétences</h1>
+      </div>
+      <div class="bandeau" aria-hidden="true"><div class="bandeau-piste"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>SQL</span><span>Figma</span><span>Illustrator</span><span>GitHub</span><span>Miro</span><span>API REST</span><span>MVC</span><span>Responsive</span><span>UX</span><span>Gestion de projet</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>SQL</span><span>Figma</span><span>Illustrator</span><span>GitHub</span><span>Miro</span><span>API REST</span><span>MVC</span><span>Responsive</span><span>UX</span><span>Gestion de projet</span></div></div>
+    </section>
+
+    <!-- ===== LANGAGES ===== -->
+    <section class="bordeaux section" data-etape="Langages" data-etape-en="Languages">
+      <div class="conteneur">
+        <div class="titre-partie"><span class="etiquette" data-en="Languages">Langages</span></div>
+        <div class="langages">
+          <div class="langage"><b>HTML</b><code>&lt;section&gt;</code></div>
+          <div class="langage"><b>CSS</b><code>display: grid;</code></div>
+          <div class="langage"><b>JavaScript</b><code>fetch()</code></div>
+          <div class="langage"><b>PHP</b><code>$pdo-&gt;prepare()</code></div>
+          <div class="langage"><b>SQL · MySQL</b><code>SELECT * FROM</code></div>
+          <div class="langage en-cours"><b>React</b><span class="badge" data-en="Currently learning">En cours d'apprentissage</span><code>useState()</code></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DOMAINES ===== -->
+    <section class="clair section" data-etape="Domaines" data-etape-en="Areas">
+      <div class="conteneur">
+        <div class="titre-partie"><span class="etiquette" data-en="Areas">Domaines</span></div>
+        <div class="domaines">
+          <div class="domaine">
+            <div class="domaine-haut">
+              <code data-en="front()">front()</code>
+              <span class="numero-grand">01</span>
+            </div>
+            <h3 data-en="Front-end">Front-end</h3>
+            <p class="pourquoi" data-en="What users see and use.">Ce que l'utilisateur voit et utilise.</p>
+            <ul><li>HTML · CSS · JavaScript</li><li data-en="Responsive design and animations">Responsive et animations</li><li data-en="Figma mockup integration">Intégration de maquettes Figma</li></ul>
+          </div>
+          <div class="domaine">
+            <div class="domaine-haut">
+              <code data-en="back()">back()</code>
+              <span class="numero-grand">02</span>
+            </div>
+            <h3 data-en="Back-end">Back-end</h3>
+            <p class="pourquoi" data-en="What makes the site run behind the scenes.">Ce qui fait fonctionner le site en coulisses.</p>
+            <ul><li data-en="PHP: PDO, MVC, CRUD">PHP : PDO, MVC, CRUD</li><li>MySQL</li><li data-en="REST API and JSON">API REST et JSON</li><li>Apache · Linux · SSH</li></ul>
+          </div>
+          <div class="domaine">
+            <div class="domaine-haut">
+              <code data-en="design()">concevoir()</code>
+              <span class="numero-grand">03</span>
+            </div>
+            <h3 data-en="Design &amp; UX">Design &amp; UX</h3>
+            <p class="pourquoi" data-en="So that every visitor understands the site right away.">Pour que chaque visiteur comprenne le site du premier coup.</p>
+            <ul><li data-en="Mockups in Figma">Maquettes sur Figma</li><li data-en="Usability and user journey">Ergonomie et parcours utilisateur</li><li data-en="Visuals with Illustrator">Visuels sur Illustrator</li></ul>
+          </div>
+          <div class="domaine">
+            <div class="domaine-haut">
+              <code data-en="organize()">organiser()</code>
+              <span class="numero-grand">04</span>
+            </div>
+            <h3 data-en="Project management">Gestion de projet</h3>
+            <p class="pourquoi" data-en="To deliver what the client expects, on time, especially as a team.">Pour livrer au client ce qu'il attend, dans les temps, surtout en équipe.</p>
+            <ul><li data-en="Breaking down and sharing tasks">Découpage et répartition des tâches</li><li data-en="Planning and progress tracking">Planification et suivi de l'avancement</li><li>Miro · Excel</li><li data-en="GitHub in a team">GitHub en équipe</li></ul>
+          </div>
+          <div class="domaine">
+            <div class="domaine-haut">
+              <code data-en="analyze()">analyser()</code>
+              <span class="numero-grand">05</span>
+            </div>
+            <h3 data-en="Communication strategy">Stratégie de communication</h3>
+            <p class="pourquoi" data-en="For a website to speak to the right people, you first have to understand them.">Pour qu'un site parle aux bonnes personnes, il faut d'abord les comprendre.</p>
+            <ul><li data-en="Competitor analysis">Étude de la concurrence</li><li data-en="Target audience and needs analysis">Analyse de la cible et de ses besoins</li><li data-en="Tone and message">Ton et message</li><li data-en="Brand guidelines and brand image">Charte graphique et image de marque</li></ul>
+          </div>
+          <div class="domaine">
+            <div class="domaine-haut">
+              <code data-en="create()">créer()</code>
+              <span class="numero-grand">06</span>
+            </div>
+            <h3 data-en="Audiovisual">Audiovisuel</h3>
+            <p class="pourquoi" data-en="To get a message across with images.">Pour faire passer un message en images.</p>
+            <ul><li data-en="Photo: shooting and editing">Photo : shooting et retouche</li><li data-en="Layout with Affinity">Mise en page sur Affinity</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOFT SKILLS ===== -->
+    <section class="section soft" data-etape="Soft skills" data-etape-en="Soft skills">
+      <div class="conteneur">
+        <div class="titre-partie"><span class="etiquette">Soft skills</span></div>
+        <div class="pastilles"><span data-en="Problem solving">Résolution de problèmes</span><span data-en="Teaching">Pédagogie</span><span data-en="Adaptability">Adaptabilité</span><span data-en="Curiosity">Curiosité</span><span data-en="Creativity">Créativité</span><span data-en="Teamwork">Travail en équipe</span><span data-en="Organization">Organisation</span><span data-en="Autonomy">Autonomie</span></div>
+      </div>
+    </section>
+
+    <!-- ===== LANGUES ===== -->
+    <section class="clair section" data-etape="Langues" data-etape-en="Languages">
+      <div class="conteneur">
+        <div class="titre-partie"><span class="etiquette" data-en="Languages">Langues</span></div>
+        <ul class="langues">
+          <li><b data-en="French">Français</b><span data-en="Native language">Langue natale</span></li>
+          <li><b data-en="English">Anglais</b><span data-en="B1 · working towards B2">B1 · B2 en cours</span></li>
+          <li><b data-en="Arabic">Arabe</b><span>C1</span></li>
+          <li><b data-en="Spanish">Espagnol</b><span data-en="B1 · working towards B2">B1 · B2 en cours</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PIED DE PAGE : CONTACT ===== -->
+  <footer class="bordeaux pied" id="contact" data-etape="Contact">
+    <div class="conteneur">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div><span class="etiquette" data-en="Email">Mail</span><p><a href="mailto:cheimalahmar@icloud.com?subject=Contact%20depuis%20votre%20portfolio">cheimalahmar@icloud.com</a></p></div>
+        <div><span class="etiquette" data-en="Phone">Téléphone</span><p><a href="tel:+33621035129">06 21 03 51 29</a></p></div>
+        <div><span class="etiquette">LinkedIn</span><p><a href="https://www.linkedin.com/in/cheima-lahmar-089190339" target="_blank" rel="noopener">Cheima Lahmar</a></p></div>
+        <div><span class="etiquette">GitHub</span><p><a href="https://github.com/cheimalahmar" target="_blank" rel="noopener">cheimalahmar</a></p></div>
+        <div><span class="etiquette" data-en="Based in">Basée à</span><p data-en="Montreuil · Paris area">Montreuil · Île-de-France</p></div>
+        <div><span class="etiquette" data-en="Available">Disponible</span><p data-en="Internship from April 2027">Stage dès avril 2027</p></div>
+      </div>
+
+      <!-- Formulaire de contact : le message est envoyé à Formspree, qui me le transfère par mail -->
+      <form class="formulaire" id="formulaire" action="https://formspree.io/f/myejgeov" method="POST">
+        <p class="etiquette" data-en="Or write to me here">Ou écrivez-moi ici</p>
+        <div class="champs">
+          <label>
+            <span data-en="Your name">Votre nom</span>
+            <input type="text" name="nom" autocomplete="name" placeholder="Prénom Nom" required>
+          </label>
+          <label>
+            <span data-en="Your email">Votre mail</span>
+            <input type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr" required>
+          </label>
+        </div>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Bonjour Cheima, …" required></textarea>
+        </label>
+        <!-- Objet du mail que je reçois -->
+        <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+        <!-- Piège anti-robots : champ invisible, les humains le laissent vide -->
+        <input type="text" name="_gotcha" class="piege" tabindex="-1" autocomplete="off">
+        <button type="submit" class="bouton" data-en="Send →">Envoyer →</button>
+        <!-- Message affiché après l'envoi (rempli par script.js) -->
+        <p class="retour-formulaire" aria-live="polite"></p>
+        <!-- Données personnelles (RGPD) -->
+        <p class="rgpd" data-en="Your name and email are only used to reply to you. They are never shared. &lt;a href='mentions-legales.html#donnees'&gt;Learn more&lt;/a&gt;">Votre nom et votre mail servent uniquement à vous répondre. Ils ne sont jamais partagés. <a href="mentions-legales.html#donnees">En savoir plus</a></p>
+      </form>
+      <div class="cercle" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="rond" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+          <text fill="currentColor" font-size="11.5" font-family="Jost, Arial, sans-serif"><textPath href="#rond" textLength="500" lengthAdjust="spacing">BUT MMI ✦ SORBONNE PARIS NORD ✦ DÉVELOPPEMENT WEB ✦</textPath></text>
+        </svg>
+        <b>C</b>
+      </div>
+    </div>
+    <div class="bas-de-page">
+      <div class="conteneur"><span>Cheima Lahmar</span><a href="mentions-legales.html" data-en="Legal notice">Mentions légales</a><span>Portfolio · 2026</span></div>
+    </div>
+  </footer>
+
+  <!-- Bouton pour remonter en haut de la page -->
+  <a href="#" class="haut" id="haut" aria-label="Retour en haut">↑</a>
+
+</body>
+</html>

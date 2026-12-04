@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr" data-domaine="design">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Educati'ON ! · Maquettes · Design & UX · Cheima Lahmar</title>
+  <meta name="description" content="Educati'ON ! · Maquettes (Maquettes mobiles · SAE 302) : Les maquettes mobiles d'Educati'ON !, une ONG imaginée en équipe pour aider les 15-26 ans à s'orienter, jusqu'à leur inscription sur Parcoursup ou Mon Master. Projet de Cheima Lahmar, étudiante en BUT MMI à Sorbonne Paris Nord.">
+  <meta name="author" content="Cheima Lahmar">
+  <link rel="canonical" href="https://cheimalahmar.github.io/projet-educati-on-maquettes.html">
+
+  <!-- Petite icône dans l'onglet du navigateur -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Aperçu quand on partage le lien (LinkedIn, messages…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Cheima Lahmar · Portfolio">
+  <meta property="og:title" content="Educati'ON ! · Maquettes · Design & UX · Cheima Lahmar">
+  <meta property="og:description" content="Educati'ON ! · Maquettes (Maquettes mobiles · SAE 302) : Les maquettes mobiles d'Educati'ON !, une ONG imaginée en équipe pour aider les 15-26 ans à s'orienter, jusqu'à leur inscription sur Parcoursup ou Mon Master. Projet de Cheima Lahmar, étudiante en BUT MMI à Sorbonne Paris Nord.">
+  <meta property="og:url" content="https://cheimalahmar.github.io/projet-educati-on-maquettes.html">
+  <meta property="og:image" content="https://cheimalahmar.github.io/img/apercu.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400&family=JetBrains+Mono&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer="defer"></script>
+  <script>
+    /* Appliqué tout de suite pour éviter un flash blanc en mode sombre */
+    try { if (sessionStorage.getItem('theme') === 'sombre') document.documentElement.classList.add('sombre'); } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">C<span>.</span></a>
+      <nav class="menu">
+        <a href="index.html" class="actif" data-en="Projects">Projets</a>
+        <a href="competences.html" data-en="Skills">Compétences</a>
+        <a href="a-propos.html" data-en="About">À propos</a>
+        <a href="#contact" class="menu-contact" data-en="Contact">Contact</a>
+      </nav>
+      <div class="boutons">
+        <a class="btn-contact" href="#contact" data-en="Contact me">Me contacter</a>
+        <button id="btn-langue" class="btn-langue" aria-label="Changer de langue / Change language"><span class="fr">FR</span><span class="en">EN</span></button>
+        <button id="btn-theme" class="btn-rond" aria-label="Mode clair ou sombre">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <!-- Bouton du menu sur téléphone (3 traits) -->
+        <button id="btn-menu" class="btn-rond btn-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== TITRE DU PROJET ===== -->
+    <section class="clair section projet-titre" data-etape="Projet" data-etape-en="Project">
+      <div class="conteneur">
+        <!-- Retour vers le dossier d'où l'on vient sur l'accueil -->
+        <a class="retour" href="index.html#design" data-en="← Back to Design &amp; UX">← Retour à Design &amp; UX</a>
+        <h1 data-en="Educati'ON ! · Mockups">Educati'ON ! · Maquettes</h1>
+        <p class="sous-titre" data-en="Mobile mockups · SAE 302">Maquettes mobiles · SAE 302</p>
+        <!-- La compétence que montre ce projet -->
+        <p class="competence-projet"><span data-en="Design">Concevoir</span><em data-en="Designing clear interfaces, so that every visitor understands the site right away.">Concevoir des interfaces claires, pour que chaque visiteur comprenne le site du premier coup.</em></p>
+      </div>
+    </section>
+
+    <!-- ===== ÉCRANS QUI DÉFILENT (la liste est en double pour boucler sans saut) ===== -->
+    <section class="clair ecrans" aria-label="Écrans de la maquette">
+      <div class="conteneur">
+      <!-- Les images défilent doucement ; un clic les arrête, on peut aussi les faire glisser -->
+      <div class="ecrans-cadre">
+      <div class="ecrans-piste"><figure><img src="img/educ-ecran1.jpg" alt="Écran Connexion" loading="lazy"><figcaption data-en="Log in">Connexion</figcaption></figure><figure><img src="img/educ-ecran2.jpg" alt="Écran Mon espace" loading="lazy"><figcaption data-en="My space">Mon espace</figcaption></figure><figure><img src="img/educ-ecran3.jpg" alt="Écran À ne pas rater" loading="lazy"><figcaption data-en="Don't miss">À ne pas rater</figcaption></figure><figure><img src="img/educ-ecran4.jpg" alt="Écran Alumni" loading="lazy"><figcaption data-en="Alumni">Alumni</figcaption></figure><figure><img src="img/educ-ecran5.jpg" alt="Écran Discussion" loading="lazy"><figcaption data-en="Chat">Discussion</figcaption></figure><figure><img src="img/educ-ecran6.jpg" alt="Écran Mes pistes" loading="lazy"><figcaption data-en="My leads">Mes pistes</figcaption></figure><figure><img src="img/educ-ecran7.jpg" alt="Écran Fiche métier" loading="lazy"><figcaption data-en="Job profile">Fiche métier</figcaption></figure><figure aria-hidden="true"><img src="img/educ-ecran1.jpg" alt="Écran Connexion" loading="lazy"><figcaption data-en="Log in">Connexion</figcaption></figure><figure aria-hidden="true"><img src="img/educ-ecran2.jpg" alt="Écran Mon espace" loading="lazy"><figcaption data-en="My space">Mon espace</figcaption></figure><figure aria-hidden="true"><img src="img/educ-ecran3.jpg" alt="Écran À ne pas rater" loading="lazy"><figcaption data-en="Don't miss">À ne pas rater</figcaption></figure><figure aria-hidden="true"><img src="img/educ-ecran4.jpg" alt="Écran Alumni" loading="lazy"><figcaption data-en="Alumni">Alumni</figcaption></figure><figure aria-hidden="true"><img src="img/educ-ecran5.jpg" alt="Écran Discussion" loading="lazy"><figcaption data-en="Chat">Discussion</figcaption></figure><figure aria-hidden="true"><img src="img/educ-ecran6.jpg" alt="Écran Mes pistes" loading="lazy"><figcaption data-en="My leads">Mes pistes</figcaption></figure><figure aria-hidden="true"><img src="img/educ-ecran7.jpg" alt="Écran Fiche métier" loading="lazy"><figcaption data-en="Job profile">Fiche métier</figcaption></figure></div>
+      </div>
+      <div class="ecrans-boutons">
+        <button class="ecrans-btn" data-sens="-1" aria-label="Images précédentes">←</button>
+        <button class="ecrans-btn pause" aria-label="Arrêter ou relancer le défilement" data-en="Pause">Pause</button>
+        <button class="ecrans-btn" data-sens="1" aria-label="Images suivantes">→</button>
+      </div>
+      </div>
+    </section>
+
+    <!-- ===== LE FICHIER FIGMA ===== -->
+    <section class="clair projet-image">
+      <div class="conteneur">
+        <figure class="figma">
+          <img src="img/educ-figma.jpg" alt="Le fichier Figma de la version mobile : composants mobiles, pages principales, articles, et les rubriques Trouve ta voie, Aides, Préparation, Qui sommes-nous" loading="lazy">
+          <figcaption data-en="The Figma file for mobile: components, main pages, articles and every section of the site">Le fichier Figma de la version mobile : composants, pages principales, articles et chaque rubrique du site</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== DESCRIPTION ===== -->
+    <section class="clair section" data-etape="Détails" data-etape-en="Details">
+      <div class="conteneur">
+        <div class="blocs">
+          <div>
+            <h3 data-en="The project">Le projet</h3>
+            <p data-en="As a team, we created Educati'ON !, an NGO helping 15-26 year-olds choose their path, up to enrolling on Parcoursup or Mon Master. Our audience lives on their phones, so we designed the site for mobile, right from the wireframes.">En équipe, on a imaginé Educati'ON !, une ONG qui aide les 15-26 ans à s'orienter, jusqu'à leur inscription sur Parcoursup ou Mon Master. Notre cible vit sur son téléphone : on a donc conçu le site pour le mobile, dès les wireframes.</p>
+          </div>
+          <div>
+            <h3 data-en="My role">Mon rôle</h3>
+            <p data-en="We had five days, as a team of four. I suggested how to split the pages and a way of working: build, review, fix, then start again. The screens scrolling above are the ones I designed.">On avait cinq jours, à quatre. J'ai proposé une répartition des pages et une façon d'avancer : on avance, on vérifie, on corrige, puis on recommence. Les écrans qui défilent plus haut sont ceux que j'ai conçus.</p>
+          </div>
+          <div>
+            <h3 data-en="My choices">Mes choix</h3>
+            <p data-en="I wanted to guide without stressing: only four sections, one main action per screen, an orientation quiz, a progress bar and reminders before each key date. The site remembers deadlines for the student.">Je voulais guider sans stresser : quatre rubriques seulement, une seule action principale par écran, un quiz d'orientation, une barre de progression et des rappels avant chaque date importante. Le site retient les échéances à la place de l'élève.</p>
+          </div>
+          <div>
+            <h3 data-en="What I can do">Ce que je sais faire</h3>
+            <p data-en="Design a journey for a specific audience and justify every usability choice.">Concevoir un parcours pour une cible précise et justifier chaque choix d'ergonomie.</p>
+          </div>
+          <div>
+            <h3 data-en="Tools &amp; methods">Outils &amp; méthodes</h3>
+            <div class="puces"><span>Figma</span><span>Design system</span><span>Wireframes</span><span data-en="Mobile first">Mobile first</span><span data-en="Project management">Gestion de projet</span><span data-en="Teamwork">Travail en équipe</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== PROJET PRÉCÉDENT / SUIVANT ===== -->
+    <section class="clair" style="padding-bottom:64px">
+      <div class="conteneur projet-nav"><a href="projet-ascomycetes.html">← Ascomycètes</a><a href="projet-pass-droit-affiches.html">Pass Droit · Affiches →</a></div>
+    </section>
+  </main>
+
+  <!-- ===== PIED DE PAGE : CONTACT ===== -->
+  <footer class="bordeaux pied" id="contact" data-etape="Contact">
+    <div class="conteneur">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div><span class="etiquette" data-en="Email">Mail</span><p><a href="mailto:cheimalahmar@icloud.com?subject=Contact%20depuis%20votre%20portfolio">cheimalahmar@icloud.com</a></p></div>
+        <div><span class="etiquette" data-en="Phone">Téléphone</span><p><a href="tel:+33621035129">06 21 03 51 29</a></p></div>
+        <div><span class="etiquette">LinkedIn</span><p><a href="https://www.linkedin.com/in/cheima-lahmar-089190339" target="_blank" rel="noopener">Cheima Lahmar</a></p></div>
+        <div><span class="etiquette">GitHub</span><p><a href="https://github.com/cheimalahmar" target="_blank" rel="noopener">cheimalahmar</a></p></div>
+        <div><span class="etiquette" data-en="Based in">Basée à</span><p data-en="Montreuil · Paris area">Montreuil · Île-de-France</p></div>
+        <div><span class="etiquette" data-en="Available">Disponible</span><p data-en="Internship from April 2027">Stage dès avril 2027</p></div>
+      </div>
+
+      <!-- Formulaire de contact : le message est envoyé à Formspree, qui me le transfère par mail -->
+      <form class="formulaire" id="formulaire" action="https://formspree.io/f/myejgeov" method="POST">
+        <p class="etiquette" data-en="Or write to me here">Ou écrivez-moi ici</p>
+        <div class="champs">
+          <label>
+            <span data-en="Your name">Votre nom</span>
+            <input type="text" name="nom" autocomplete="name" placeholder="Prénom Nom" required>
+          </label>
+          <label>
+            <span data-en="Your email">Votre mail</span>
+            <input type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr" required>
+          </label>
+        </div>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Bonjour Cheima, …" required></textarea>
+        </label>
+        <!-- Objet du mail que je reçois -->
+        <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+        <!-- Piège anti-robots : champ invisible, les humains le laissent vide -->
+        <input type="text" name="_gotcha" class="piege" tabindex="-1" autocomplete="off">
+        <button type="submit" class="bouton" data-en="Send →">Envoyer →</button>
+        <!-- Message affiché après l'envoi (rempli par script.js) -->
+        <p class="retour-formulaire" aria-live="polite"></p>
+        <!-- Données personnelles (RGPD) -->
+        <p class="rgpd" data-en="Your name and email are only used to reply to you. They are never shared. &lt;a href='mentions-legales.html#donnees'&gt;Learn more&lt;/a&gt;">Votre nom et votre mail servent uniquement à vous répondre. Ils ne sont jamais partagés. <a href="mentions-legales.html#donnees">En savoir plus</a></p>
+      </form>
+      <div class="cercle" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="rond" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+          <text fill="currentColor" font-size="11.5" font-family="Jost, Arial, sans-serif"><textPath href="#rond" textLength="500" lengthAdjust="spacing">BUT MMI ✦ SORBONNE PARIS NORD ✦ DÉVELOPPEMENT WEB ✦</textPath></text>
+        </svg>
+        <b>C</b>
+      </div>
+    </div>
+    <div class="bas-de-page">
+      <div class="conteneur"><span>Cheima Lahmar</span><a href="mentions-legales.html" data-en="Legal notice">Mentions légales</a><span>Portfolio · 2026</span></div>
+    </div>
+  </footer>
+
+  <!-- Bouton pour remonter en haut de la page -->
+  <a href="#" class="haut" id="haut" aria-label="Retour en haut">↑</a>
+
+</body>
+</html>
